@@ -32,7 +32,7 @@ const examples=[
   ['Sensor pair',.88,'The hydrophone records pressure at a point. Each DAS channel measures axial strain over a length of fiber.']
 ];
 const dasDetail=`
-  <h3>Fiber-optic sensing</h3>
+  <h3>Distributed Acoustic Sensing</h3>
   <h2 id="topic-question">What can a seafloor cable hear?</h2>
   <p>I compare axial strain measured by distributed acoustic sensing (DAS) with acoustic pressure recorded by a hydrophone at the same location.</p>
   <figure class="example">

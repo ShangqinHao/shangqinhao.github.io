@@ -18,10 +18,13 @@ nav{gap:32px}
 nav a{font-weight:500;color:inherit}
 .links{gap:18px;font-size:15px;flex-wrap:wrap}
 .menus{display:grid;justify-items:end;gap:10px}
-.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);column-gap:4%}
+@media(min-width:841px){
+ .topics article{display:grid;grid-row:span 2;grid-template-rows:subgrid;align-items:start}
+}
 button{appearance:none;padding:0;cursor:pointer;background:none;color:inherit;border:none;text-align:left;font:inherit}
 .topic{display:block;width:100%}
-.title{display:flex;gap:6px;justify-content:space-between;align-items:center;font-size:clamp(23px,2.1vw,32px);font-weight:600}
+.title{display:flex;text-wrap:balance;gap:6px;justify-content:space-between;align-items:center;font-size:clamp(23px,2.1vw,32px);font-weight:600}
 .title span{color:var(--accent);font-size:.75em;font-weight:400}
 .topics p{margin-top:13px;max-width:41ch}
 .home .statement{margin:34px 0 10px;width:86%;max-width:1050px}
